@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Sensitive data
+.env
+
+# Large Model Files (MobileNetV2 weights)
+*.h5
+*.pth
+*.weights
+
+# Datasets
+datasets/
+data/
+*.mp4
+*.jpg
+*.png
+
+# Editor specific
+.vscode/
+.idea/
